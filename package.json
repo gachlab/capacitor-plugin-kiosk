@@ -10,7 +10,8 @@
   "files": [
     "android/src/main/",
     "android/build.gradle",
-    "dist/"
+    "dist/",
+    "android/proguard-rules.pro"
   ],
   "author": "Guillermo Carrillo",
   "license": "MIT",
@@ -44,8 +45,8 @@
     "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "@capacitor/android": "^8.0.1",
-    "@capacitor/core": "^8.0.1",
+    "@capacitor/android": "^9.0.0",
+    "@capacitor/core": "^9.0.0",
     "@ionic/prettier-config": "^4.0.0",
     "prettier": "^3.8.0",
     "prettier-plugin-java": "^2.8.1",
@@ -55,7 +56,7 @@
     "esbuild": "^0.28.0"
   },
   "peerDependencies": {
-    "@capacitor/core": "^8.0.1"
+    "@capacitor/core": ">=9.0.0"
   },
   "publishConfig": {
     "access": "public"
