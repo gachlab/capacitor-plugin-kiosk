@@ -107,6 +107,13 @@ Fires when the app leaves kiosk mode. `reason` is `'api'` when triggered by `exi
 
 Android does not push lock-task changes to normal apps, so a user/system exit performed while the app is backgrounded is only detected when the activity next resumes (latency). Real-time detection requires the app to be Device Owner; `'system'` is reserved for that future detector.
 
+## Capacitor 9
+
+From the next major release the plugin targets Capacitor 9:
+
+- Requires Capacitor 9+ (`@capacitor/core >=9.0.0`) and Node.js 24+
+- Requires Android compileSdk 37, minSdk 26, Java 21 (AGP 9.4, Gradle 9.8)
+
 ## Migration from v1
 
 v2 is a breaking change due to the Capacitor 5 → 8 upgrade:
