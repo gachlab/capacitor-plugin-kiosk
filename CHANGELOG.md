@@ -2,9 +2,20 @@
 
 ## Unreleased
 
+## 3.0.0 (2026-12-13)
+
+### ⚠ Breaking changes
+
+Capacitor 9 release. Apps must be on Capacitor 9 to upgrade.
+
+- **Capacitor 9 required:** peer dependency `@capacitor/core >=9.0.0`.
+- **Android:** `minSdk` 26 (was 24) and `compileSdk` 37 (was 36), built with AGP 9.4.1 and Gradle 9.8.2. The default values now read `rootProject.hasProperty`, as the Capacitor 9 template does.
+
 ### Build
 
-- Bumped Android Gradle Plugin `8.13.0` → `9.2.1` and Gradle wrapper `8.14.3` → `9.5.1` so the plugin's own CI builds against the same AGP major (9.x) that consumer apps use. No consumer-facing change — consuming apps apply their own root AGP at build time.
+- The Android library now ships `proguard-rules.pro` as consumer rules, so it is ready for the R8 release builds of the Capacitor 9 template.
+- The example app (the CI E2E host) uses the Capacitor 9 template: Android edge-to-edge with R8 in release.
+- CI runs on Node 24, and the Android E2E no longer saves the shared emulator snapshot (`-no-snapshot-save`), so one job's app state can't leak into the next.
 
 ## 2.0.1 (2026-05-21)
 
